@@ -1,0 +1,15 @@
+# One public GOV.UK page per line. Lines starting with # are ignored.
+# Missing pages are reported as SKIPPED, not fatal.
+https://www.gov.uk/skilled-worker-visa
+https://www.gov.uk/skilled-worker-visa/your-job
+https://www.gov.uk/skilled-worker-visa/when-you-can-be-paid-less
+https://www.gov.uk/skilled-worker-visa/if-you-work-in-healthcare-or-education
+https://www.gov.uk/skilled-worker-visa/knowledge-of-english
+https://www.gov.uk/skilled-worker-visa/how-much-it-costs
+https://www.gov.uk/skilled-worker-visa/documents-you-must-provide
+https://www.gov.uk/skilled-worker-visa/apply-from-outside-the-uk
+https://www.gov.uk/skilled-worker-visa/your-partner-and-children
+https://www.gov.uk/skilled-worker-visa/extend-your-visa
+https://www.gov.uk/skilled-worker-visa/update-your-visa-if-you-change-job-or-employer
+https://www.gov.uk/skilled-worker-visa/switch-to-this-visa
+https://www.gov.uk/skilled-worker-visa/second-job

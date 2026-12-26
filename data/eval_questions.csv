@@ -1,0 +1,31 @@
+question,expected_source,must_contain,answerable
+How much money must I have in my bank account to support myself?,how-much-it-costs,"£1,270",yes
+For how many days must I have held that money?,how-much-it-costs,28 days,yes
+What is the usual healthcare surcharge per year?,how-much-it-costs,"£1,035",yes
+What is the standard application fee from outside the UK for up to 3 years?,how-much-it-costs,£819,yes
+What is the application fee if my job is on the immigration salary list and I stay up to 3 years?,how-much-it-costs,£628,yes
+What English level do I need if I am switching from a different visa?,knowledge-of-english,B2,yes
+What test do I take if I have no qualification that proves my English?,knowledge-of-english,Secure English Language Test,yes
+Does a degree taught in English prove my knowledge of English?,knowledge-of-english,taught in English,yes
+How many hours a week can I work in another job on this visa?,second-job,20 hours,yes
+Can I do voluntary work on this visa?,second-job,unpaid,yes
+What must I do if I work more than 20 hours a week in another job?,second-job,certificate of sponsorship,yes
+What is the standard minimum salary for the Skilled Worker visa?,your-job,"£41,700",yes
+What is the lowest salary allowed if I can be paid less as a Graduate visa holder?,when-you-can-be-paid-less,"£33,400",yes
+What percentage of the going rate can a Graduate visa holder be paid?,when-you-can-be-paid-less,70%,yes
+What documents do I need when I apply?,documents-you-must-provide,certificate of sponsorship,yes
+Do I need a criminal record certificate?,documents-you-must-provide,criminal record certificate,yes
+"If I am under 28, from which countries do I need a criminal record certificate?",documents-you-must-provide,12 months,yes
+How long can a Skilled Worker visa last before I need to extend it?,skilled-worker-visa,5 years,yes
+How soon before my start date can I apply?,skilled-worker-visa,3 months,yes
+How long does a decision take if I apply from outside the UK?,skilled-worker-visa,3 weeks,yes
+How long does a decision take if I apply from inside the UK?,skilled-worker-visa,8 weeks,yes
+Will my partner's visa switch automatically if I switch mine?,switch-to-this-visa,automatically,yes
+Can I travel outside the UK while my switch application is being decided?,switch-to-this-visa,withdrawn,yes
+When do I need to apply to update my visa?,update-your-visa-if-you-change-job-or-employer,different employer,yes
+How much does a standard appointment at a visa application centre cost?,apply-from-outside-the-uk,£76.50,yes
+What is the best pizza restaurant in London?,,,no
+Who won the football world cup in 2010?,,,no
+How do I bake a chocolate cake?,,,no
+What is the capital of France?,,,no
+How do I fix a flat bicycle tyre?,,,no
