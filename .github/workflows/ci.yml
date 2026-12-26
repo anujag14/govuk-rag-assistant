@@ -9,5 +9,5 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r requirements-dev.txt
-      - run: flake8 src tests app.py --max-line-length 100
-      - run: pytest -q
+      - run: python -m flake8 src tests app.py --max-line-length 100
+      - run: python -m pytest -q
