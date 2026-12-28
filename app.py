@@ -1,6 +1,7 @@
 """Streamlit app: ask a question, see the answer and its sources."""
 import streamlit as st
 
+from src.agent import run_agent
 from src.answer import DISCLAIMER, answer
 from src.retrieve import Retriever, load_chunks
 
@@ -14,8 +15,13 @@ def get_retriever():
     return Retriever(load_chunks())
 
 
+use_agent = st.toggle("Agent mode (uses tools such as a salary check)")
 question = st.text_input("Ask a question about the guidance")
-if question:
+if question and use_agent:
+    result = run_agent(question, get_retriever())
+    st.write(result["answer"])
+    st.caption(f"Tools used: {', '.join(result['tools_used'])} | mode: {result['mode']}")
+elif question:
     result = answer(question, get_retriever())
     st.write(result["answer"])
     if result["sources"]:

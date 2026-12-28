@@ -1,0 +1,4 @@
+# Optional: only if you set LLM_BACKEND to openai or ollama
+-r requirements.txt
+langchain-openai>=1.0
+langchain-ollama>=1.0

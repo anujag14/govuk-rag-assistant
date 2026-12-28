@@ -38,5 +38,14 @@ Optional language model: copy `.env.example` to `.env` and set `LLM_BACKEND` to 
 
 What I learned: retrieval is strong, but the answer step loses facts. Showing more context helped, while a shorter, sentence-level answer made it worse. One off-topic question still slips through because its match score sits just above the refusal cutoff. Raising the cutoff would also block some correct answers, so it is a precision-recall trade-off. I tuned on the same 30 questions, so a fresh test set would give a fairer estimate.
 
+## Agent mode and Docker
+`src/agent.py` adds a small tool-using agent built with LangChain. It has two tools: `search_guidance` (the retriever) and `check_salary` (compares a salary with the GOV.UK general and new-entrant minimums, using `data/thresholds.json`). With `LLM_BACKEND=openai` or `ollama`, the model decides which tool to call. With no model, a rule-based router calls the same tools, so tests and the demo run without a key. The agent loop is tested with a fake chat model (`tests/test_agent.py`).
+
+```
+docker build -t govuk-rag-assistant .
+docker run -p 8501:8501 govuk-rag-assistant
+```
+CI builds the Docker image on every push.
+
 ## Limitations and next steps
 TF-IDF search misses paraphrases; next steps are embeddings with hybrid search, a language model for concise answers, a separate unseen test set, and a simple agent tool.
