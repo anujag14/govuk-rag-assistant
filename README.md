@@ -47,5 +47,11 @@ docker run -p 8501:8501 govuk-rag-assistant
 ```
 CI builds the Docker image on every push.
 
+**API:** `src/api.py` serves the assistant as a FastAPI service with `POST /ask`, `POST /agent` and `GET /health`.
+```
+uvicorn src.api:app --port 8000
+```
+Then open http://localhost:8000/docs to try it.
+
 ## Limitations and next steps
 TF-IDF search misses paraphrases; next steps are embeddings with hybrid search, a language model for concise answers, a separate unseen test set, and a simple agent tool.
